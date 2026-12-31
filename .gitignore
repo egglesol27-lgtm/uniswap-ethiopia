@@ -1,0 +1,87 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Local environment files and secrets
+**/.env
+**/.env.*
+**/.env.example
+
+# Local machine configuration
+local.properties
+**/local.properties
+
+# Android and Gradle generated files
+.gradle/
+**/.gradle/
+.kotlin/
+**/.kotlin/
+**/build/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+
+# Go binaries and generated outputs
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Logs and diagnostic files
+*.log
+
+# Backups and experimental candidates
+*.bak
+*.candidate
+*.candidate.*
+*.dump
+
+# Temporary diagnostic directories
+.tmp_pooldiag_compile/
+.validation_preferences_lock/
+migrations-000010-test-source/
+
+# Database backups
+backups/
+
+# Private keys and certificates
+*.pem
+*.key
+*.crt
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Historical source backups
+*.before-*
+*-backup*
+*.swap-backup
+
+# Experimental and rejected source candidates
+*-candidate*
+*.candidate*
+*.rejected
+*.malformed-copy
+
+# Temporary matching diagnostics
+backend/matching-overlay.json
